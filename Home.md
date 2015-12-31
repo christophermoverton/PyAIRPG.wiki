@@ -1,0 +1,1 @@
+Welcome to the page.  Code base is given by an assortment of ongoing code projects of mine, suited inside outside of blender.  
